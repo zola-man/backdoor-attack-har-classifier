@@ -77,7 +77,7 @@ Input (561) → Linear(128) → ReLU → Dropout(0.3)
 | Hyperparameter | Value |
 |---|---|
 | Loss function | Cross Entropy Loss |
-| Optimizer | Adam |
+| Optimizer | ErrorOptimizerAgent |
 | Learning rate | 0.001 |
 | Epochs | 50 |
 | Dropout rate | 0.3 |
